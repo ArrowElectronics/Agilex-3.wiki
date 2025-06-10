@@ -2,6 +2,6 @@
 <!--
 -->
 
-[Purchase Platform Boards](https://www.arrow.com/en/products/axe5-eagle-es/trenz-electronic-gmbh)  
+[Purchase Platform Boards](https://www.arrow.com/en/products/axc3000/trenz-electronic-gmbh?q=AXC3000)  
 [Contact Us](mailto:fpga_support@arrow.com)
 
