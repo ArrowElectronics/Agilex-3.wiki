@@ -58,21 +58,21 @@ The AXC3000 is an FPGA board, based on Altera&trade; Agilex&reg; 3 FPGA (no HPS)
 
 The following platforms are ready to be used in their existing state and do not require additional development effort
 
-* [First Agilex 3 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex3-Reference-Design-AXC3000)
-* [First Nios V Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Nios-V-Reference-Design-AXC3000)
+* [First Agilex 3 Reference Design](https://github.com/ArrowElectronics/Agilex-3/wiki/First-Agilex3-Reference-Design-AXC3000)
+* [First Nios V Reference Design](https://github.com/ArrowElectronics/Agilex-3/wiki/First-Nios-V-Reference-Design-AXC3000)
 * [Accelerometer/Temperature/Power Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/Accelerometer-Temperature-Power-Reference-Design-AXC3000)
 
 
 
 ## Developer Documentation
 
-* [AXC3000 User Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-AXC3000-User-Guide)
-* [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-AXC3000-block-diagrams)
-* [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXC3000/SCH-TEI0181-01-MDE-2-A.PDF)
-* [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXC3000/AD-TEI0181-01-MDE-2-A.PDF)
-* [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXC3000/BOM-TEI0181-01-MDE-2-A.csv)
-<!-- * [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)-->
-* [Agilex&reg; 5 E-Series Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
+* [AXC3000 User Guide](https://github.com/ArrowElectronics/Agilex-3/wiki/AXE5-AXC3000-User-Guide)
+* [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-3/wiki/AXE5-AXC3000-block-diagrams)
+* [Board Schematics](https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/SCH-TEI0181-01-MDE-2-A.PDF)
+* [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/AD-TEI0181-01-MDE-2-A.PDF)
+* [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/BOM-TEI0181-01-MDE-2-A.csv)
+<!-- * [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-3/wiki/AXE5-Eagle-connector-pinout)-->
+* [Agilex&reg; 3 Resources](https://github.com/ArrowElectronics/Agilex-3/wiki/Resources)
 
 
 <br><br>
