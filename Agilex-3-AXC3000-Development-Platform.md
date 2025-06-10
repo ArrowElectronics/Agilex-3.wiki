@@ -5,6 +5,7 @@
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/promo3/read_getting_started.png" width="500"  />
 
 # Table of Contents
+1. [Safety caution](https://github.com/ArrowElectronics/Agilex-3/wiki/AXC3000-Safety)
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-3/wiki/Getting-Started-AXC3000)
