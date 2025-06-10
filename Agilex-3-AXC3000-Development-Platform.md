@@ -66,8 +66,8 @@ The following platforms are ready to be used in their existing state and do not 
 
 ## Developer Documentation
 
-* [AXC3000 User Guide](https://github.com/ArrowElectronics/Agilex-3/wiki/AXE5-AXC3000-User-Guide)
-* [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-3/wiki/AXE5-AXC3000-block-diagrams)
+* [AXC3000 User Guide](https://github.com/ArrowElectronics/Agilex-3/wiki/AXC3000-User-Guide)
+* [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-3/wiki/AXC3000-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/SCH-TEI0181-01-MDE-2-A.PDF)
 * [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/AD-TEI0181-01-MDE-2-A.PDF)
 * [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/BOM-TEI0181-01-MDE-2-A.csv)
