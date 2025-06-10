@@ -116,7 +116,7 @@ This will take a few seconds to complete.
 
          $ juart-terminal
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXE5000/niosv_hello_world_agilex3.png" width="850" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXE5000/niosv_hello_world_agilex5.png" width="850" hspace="20"/><br>
  
 <br>  
 
