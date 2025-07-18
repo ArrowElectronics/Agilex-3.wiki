@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This reference design demonstrates a few features of the Agilex&trade; 3 and the AXC3000 evaluation board. It software running on the NIOS-V processor, implements 2 demos. When switching between demos, push-button S2 needs to be pressed. A red LED is always blinking to indicate the sign of life.
+This reference design demonstrates a few features of the Agilex&trade; 3 and the AXC3000 evaluation board. Its' software running on the NIOS-V processor implements 2 demos. When switching between demos push-button S2 needs to be pressed. A red LED is always blinking to indicate the sign of life.
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/axe5000_assembly.png" width="600" hspace="20"/><br>
 
