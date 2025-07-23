@@ -32,8 +32,8 @@ The AXC3000 is an FPGA board, based on Altera&trade; Agilex&reg; 3 FPGA (no HPS)
 ### Key Features
 
 #### __FPGA__
-- Altera&trade; Agilex&reg; 3 FPGA (A3C008BM16AE6S)
-- Package: MBGA 896-pin 16mm x 16mm 0.5mm pitch (M16A)
+- Altera&trade; Agilex&reg; 3 FPGA (A3CY100BM16AE7S)
+- Package: 16mm x 16mm 0.5mm pitch (M16A)
 - Speed Grade: 6
 - Temperature: Extended (Tj = 0 °C to 100 °C)
 #### __Memory/Storage__
