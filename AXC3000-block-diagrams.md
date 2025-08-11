@@ -11,7 +11,7 @@ The board is 25mm x71mm.
 
 ## Top Board & Bottom View
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXE5000/AXE5000-Numbered.png" width="300" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/AXC3000-Numbered.png" width="300" hspace="30"/>
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXE5000/dot_1.png" width="25" valign="middle" />  [Altera Agilex 3 FPGA](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/3.html)   
 The boards has the A3CYBM16AE7S Agilex-3 FPGA with these major features:   
