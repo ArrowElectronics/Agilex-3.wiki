@@ -9,10 +9,7 @@ The board is 25mm x71mm.
 
 <br><br>
 
-## Top Board View Place Holder
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXE5000/AXE5000.png" width="300" hspace="30"/>
-
-<br><br>
+## Top Board & Bottom View
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXE5000/AXE5000-Numbered.png" width="300" hspace="30"/>
 
