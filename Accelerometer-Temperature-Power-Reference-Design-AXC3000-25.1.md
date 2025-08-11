@@ -79,7 +79,7 @@ The following components are required for the demo:
 * AXC3000 (TEI0131) development board,
 * USB C Cable
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXE5000/AXE5000.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/TEI0131-01_0.png" width="400" hspace="20"/><br>
 
 ### Assemble the Hardware
 
