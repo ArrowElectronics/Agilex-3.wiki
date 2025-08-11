@@ -22,7 +22,7 @@ This Arrow Electronics full-featured development kit uses the latest Altera&trad
 
 Arrow’s Devkit enables customers to evaluate the features of the Agilex&reg; 3 and speed up their development. With the CRUVI HS and Arduino MKR connectors, various adapter boards can be connected, to add more peripherals.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/TEI0181-01_0.jpg" width="600" hspace="30" />
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/TEI0131-01_0.png" width="600" hspace="30" />
 
 Completed reference designs are provided with a Quick Start guide, and instructions on how to rebuild the design.
 
