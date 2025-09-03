@@ -81,14 +81,22 @@ Open the Quartus Programmer
 
         $ Tools --> Programmer
 
+Add JTAG Hardware. If the Hardware Setup has 'No hardware'
+
+ <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/blaster_setup.png" width="500" hspace="20"/><br>
+
+        $ Press the Hardware Setup button
+        $ Double click USB Blaster III. Press Close
+
+ <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/add_hardware.png" width="400" hspace="20"/><br>
+
 Detect the JTAG chain
 
         $ Processing --> Auto Detect
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/prog_auto_3_jtag.png" width="500" hspace="20"/><br>
 
-Select the A3CY100BM16AE7S device in the topology diagram
-
+Select the A3CY100BM16A device in the topology diagram
 Program the device
 
         $ Edit --> Change File. Select output_files/axc3000_top.sof
