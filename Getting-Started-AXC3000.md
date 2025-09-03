@@ -10,6 +10,7 @@ The AXC3000 is delivered with the Accelerometer/Temperature/Power Reference desi
     1. winget install --id Git.Git -e --source winget
 1. Download [Quartus Prime Pro](https://www.intel.com/content/www/us/en/collections/products/fpga/software/downloads.html) for Windows or Linux to build the FPGA reference designs. Reference Designs specify which revision is required.
 1. Download a free license for Agilex 3  from the [Intel Self Service Licensing Center](https://licensing.intel.com/psg/s/?language=en_US)
+1. Remove the film covering the DIP_SW.
 
 Please note that there is a **persistent menu** available on the top right hand side of all wiki pages
 
