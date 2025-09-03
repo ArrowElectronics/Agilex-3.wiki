@@ -78,9 +78,9 @@ Detect the JTAG chain
 
         $ Processing --> Auto Detect
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/promo3/prog_auto_3_jtag.png" width="400" hspace="20"/><br>
 
-Select the A3CY100BM16AE7S device in the topology diagram
+Select the A3CY100BM16A device in the topology diagram
 
 Program the device
 
