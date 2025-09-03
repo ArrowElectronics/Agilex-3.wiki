@@ -1,5 +1,3 @@
-# Under Construction
-
 # Arrow AXC3000 Development Platform featuring the [Altera&reg; Agilex&trade; 3](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/3.html)
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/promo3/read_getting_started.png" width="500"  />
