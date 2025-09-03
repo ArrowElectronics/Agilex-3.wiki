@@ -1,5 +1,3 @@
-
-
 ## Introduction
 
 This reference design demonstrates a few features of the Agilex&trade; 3 and the AXC3000 evaluation board. Its' software running on the NIOS-V processor implements 2 demos. When first powering on or switching between demos push-button S2 needs to be pressed. A red LED is always blinking to indicate the sign of life.
