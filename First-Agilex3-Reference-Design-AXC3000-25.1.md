@@ -67,12 +67,12 @@ Open the Quartus Programmer
 
 Add JTAG Hardware. If the Hardware Setup has 'No hardware' status
 
- <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/add_hardware.png" width="500" hspace="20"/><br>
+ <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/blaster_setup.png" width="500" hspace="20"/><br>
 
         $ Press the Hardware Setup button
         $ Double click USB Blaster III. Press Close
 
- <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/blaster_setup.png" width="400" hspace="20"/><br>
+ <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/add_hardware.png" width="400" hspace="20"/><br>
 
 Detect the JTAG chain
 
