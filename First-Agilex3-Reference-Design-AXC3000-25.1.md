@@ -65,7 +65,7 @@ Open the Quartus Programmer
 
         $ Tools --> Programmer
 
-Add JTAG Hardware. If the Hardware Setup has 'No hardware' status
+Add JTAG Hardware. If the Hardware Setup has 'No hardware'
 
  <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/blaster_setup.png" width="500" hspace="20"/><br>
 
