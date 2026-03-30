@@ -70,6 +70,7 @@ The following platforms are ready to be used in their existing state and do not 
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-3/wiki/AXC3000-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/SCH-TEI0131-01-P001.PDF)
 * [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/AD-TEI0131-01-P001.PDF)
+* [Board Dimensions](https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DIM-TEI0131-01.PDF)
 * [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/BOM-TEI0131-01-P001.xlsx)
 <!-- * [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-3/wiki/AXE5-Eagle-connector-pinout)-->
 * [Agilex&reg; 3 Resources](https://github.com/ArrowElectronics/Agilex-3/wiki/Resources)
