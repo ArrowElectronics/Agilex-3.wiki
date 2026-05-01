@@ -201,7 +201,7 @@ For a Nios V/g processor running a typical embedded application — which is exa
 
 The following components are required for the demo:
 
-* AXC3000 (TEI0181) development board,
+* AXC3000 (TEI0131) development board,
 * USB C Cable
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/AXC3000.png" width="400" hspace="20"/><br>
