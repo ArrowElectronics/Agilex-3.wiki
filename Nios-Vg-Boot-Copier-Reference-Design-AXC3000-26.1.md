@@ -212,7 +212,7 @@ The following components are required for the demo:
 
 ## Flash the FPGA Configuration File
 
-* Download the FPGA jic image [axc3000_top.jic](https://axc#000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX3_REFDES/axc3000_top.jic)
+* Download the FPGA jic image [axc3000_top.jic](https://axc3000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX3_REFDES/axc3000_top.jic)
 
 Open the Quartus Programmer
 
