@@ -61,6 +61,7 @@ The following platforms are ready to be used in their existing state and do not 
 * [First Agilex 3 Reference Design](https://github.com/ArrowElectronics/Agilex-3/wiki/First-Agilex3-Reference-Design-AXC3000)
 * [First Nios V Reference Design](https://github.com/ArrowElectronics/Agilex-3/wiki/First-Nios-V-Reference-Design-AXC3000)
 * [Accelerometer/Temperature/Power Reference Design](https://github.com/ArrowElectronics/Agilex-3/wiki/Accelerometer-Temperature-Power-Reference-Design-AXC3000)
+* [Nios&reg; V/g Boot Copier Reference Design](https://github.com/ArrowElectronics/Agilex-3/wiki/Nios-Vg-Boot-Copier-Reference-Design-AXC3000)
 
 
 
