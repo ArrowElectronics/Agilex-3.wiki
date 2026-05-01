@@ -229,7 +229,7 @@ Add JTAG Hardware. If the Hardware Setup has 'No hardware'
 
 ### Flash the QSPI device
 
-Select the A5EC008BM16A device in the topology diagram
+Select the A3CY100BM16A device in the topology diagram
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/select_device.png" width="400" hspace="20"/><br>
 
