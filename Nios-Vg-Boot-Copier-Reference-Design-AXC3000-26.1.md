@@ -233,7 +233,7 @@ Select the A3CY100BM16A device in the topology diagram
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/select_device.png" width="400" hspace="20"/><br>
 
-        $ Edit --> Change File. Select output_files/axC3000_top.jic
+        $ Edit --> Change File. Select axC3000_top.jic
         $ Click the 'Program/Configure' check box.
         $ Processing --> Start
 
