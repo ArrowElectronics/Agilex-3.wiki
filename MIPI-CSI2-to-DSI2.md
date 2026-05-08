@@ -32,7 +32,7 @@ The reference design includes
 * 2x RGB LED
 * Light Weight UART
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/falcon_pip_bd.png" width="600" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2_block_diagram.png" width="700" hspace="20"/><br>
 
 
 
@@ -40,17 +40,26 @@ The reference design includes
 
 The following components are required for the demo:
 
-* AXE5-Falcon (TEI0183) development board,
+* AXC3000 (TEI0131) development board,
 * USB C Cable
-* 2x ams OSRAM Mira220 cameras
-* HDMI Cable
-* HDMI Monitor/TV
+* 2x jumper wires
+* ams OSRAM Mira220 camera
+* Waveshare 8" 1280x800 DSI LCD display
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/falcon_pip_pic.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2.png" width="700" hspace="20"/><br>
 
 ### Assemble the Hardware
 
-* Plug the USB Cable into J9, the USB C connector.
+* Plug the USB Cable into the LCD display USB-C port
+* Connect jumper wires between LCD 5V/GND ports to AXC3000 5V/GND header pins
+* Connect the Mira220 camera to CRUVI adapter TEI0278 "Camera" connector via 15-pin FPC
+
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2.png" width="700" hspace="20"/><br>
+
+* Connect the LCD Panel to the CRUVI adapter TEI0278 "Display" connector via 15-pin FPC
+
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2.png" width="700" hspace="20"/><br>
+
 
 ## Flash the FPGA Configuration File
 
