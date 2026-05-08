@@ -17,6 +17,10 @@ This _Quick Start Guide_ describes the architecture of this reference design. It
 
 ## Theory of Operation
 
+This reference design demonstrates the Agilex-3 MIPI capabilities. Video from the ams OSRAM Mira220 camera enters the Agilex-3 via the MIPI CSI-2 and goes though a few Video ISP modules and gets triple-buffered in a pseudoRAM. From there is is read, passes through more Video ISP and MIPI DSI-2, on its way to the DSI LCD panel.
+
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/flow_diagram.png" width="800" hspace="20"/><br>
+
 ### Block diagram.
 
 The reference design includes
