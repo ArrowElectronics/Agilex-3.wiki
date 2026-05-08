@@ -15,13 +15,39 @@ This _Quick Start Guide_ describes the architecture of this reference design. It
 
 ## Overview
 
+This reference design demonstrates the Agilex-3 MIPI capabilities. Video from the ams OSRAM Mira220 camera enters the Agilex-3 via the MIPI CSI-2 and goes though a few Video ISP modules and gets triple-buffered in a pseudoRAM. From there is is read, passes through more Video ISP and MIPI DSI-2, on its way to the DSI LCD panel.
+
+In addition to live video, touching the screen displays a yellow frame at the finger position. As the user moves the finger on the screen, the yellow frame tracks it.
+
 ## Theory of Operation
 
-This reference design demonstrates the Agilex-3 MIPI capabilities. Video from the ams OSRAM Mira220 camera enters the Agilex-3 via the MIPI CSI-2 and goes though a few Video ISP modules and gets triple-buffered in a pseudoRAM. From there is is read, passes through more Video ISP and MIPI DSI-2, on its way to the DSI LCD panel.
+The Mira220 is initialized to generate 1280x800 image at 30fps. MIPI camera data enters the Agilex-3 via the hard DPHY IP then enters the CSI-2 RX IP to be processed and sent out as an axi video streaming interface. It passes through White Balance and Demosaic IP to convert 12-bit Bayer to 24-bit RGB as 4 pixels in parallel. Since the pseudoRAM is 16MB and its controller is limited to 10MHz operation in evaluation mode, the video data needs to be scaled down. The scaling is done to 320x200 arbitrarily. From there the Video Frame Writer stores the video in 3 rolling buffers (in the pseudoRAM).
+<br>
+
+On the output side, the data is read from the pseudoRAM as 1 pixel in parallel, it goes through scaling up to regain the 1280x800 resolution. A mixer is used to allow the yellow frame overlay to occur, and for debug purposes, a Test Pattern Generator is used at the input of the Mixer. The DSI-2 expects streaming data to be in "Full" variant, so a protocol converter IP is used to make that conversion. The DSI-2 takes the streaming video and applies user-programmed timing parameters to get a 1280x800 @60fps display on the DSI panel.
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/flow_diagram.png" width="800" hspace="20"/><br>
 
+The Camera configuration file used by the Sensor Configuration Tool v1.4 is provided in the ***scripts*** subfolder. The user can modify it to obtain a different resolution. From that tool, a .csv file is exported and edited to look like the .txt file in the same folder. Initialization settings from the .txt file are used to populate the Mira220 .h file in the ***software/mipi_app*** subfolder.
+
+In addition to setting up IP blocks in the Platform Designer tool, the user still does more initialization using a NIOS-V CPU. Selecting which video source drives the Mixer is done via user interaction by means of a terminal emulator running at 115200 baud.
+
+<br>
+
+The DSI timing is important and should match DSI LCD panel needs. The diagram below shows how parameter settings map into the video frame.
+
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/dsi_framing.png" width="500" hspace="20"/><br>
+
+The timing diagrams below show how these parameters map into the video timing diagram.
+
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/dsi_timing.png" width="500" hspace="20"/><br>
+
+
+<br>
+
 ### Block diagram.
+
+
 
 The reference design includes
 
