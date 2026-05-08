@@ -46,32 +46,26 @@ The following components are required for the demo:
 * ams OSRAM Mira220 camera
 * Waveshare 8" 1280x800 DSI LCD display
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2.png" width="700" hspace="20"/><br>
 
 ### Assemble the Hardware
 
 * Plug the USB Cable into the LCD display USB-C port
-* Connect jumper wires between to LCD 5V/GND header pins
-* Connect 15-pin FPC to the LCD panel with conductors facing up 
-* Plug the USB Cable into the LCD display USB-C port
+* Connect jumper wires to the LCD 5V/GND header pins
+* Connect 15-pin FPC cable to the LCD panel with conductors facing up 
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/dsi_wires.png" width="500" hspace="20"/><br>
 
-* Connect jumper wires to the AXC3000 5V/GND MKR header pins
+* Connect jumper wires to the AXC3000 5V/GND MKR header pins, which provides it with 5V from the LCD panel
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/axc3000_wires.png" width="300" hspace="20"/><br>
 
-* Connect 15-pin FPC to the LCD panel with conductors facing up 
-
-
 * Connect the Mira220 camera to CRUVI adapter TEI0278 "Camera" connector via 15-pin FPC
-
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2.png" width="700" hspace="20"/><br>
-
 * Connect the LCD Panel to the CRUVI adapter TEI0278 "Display" connector via 15-pin FPC
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2.png" width="700" hspace="20"/><br>
 
+
+<br>
 
 ## Flash the FPGA Configuration File
 
@@ -138,13 +132,17 @@ Initially, the code displays 16 different colors on the RGB LED. Once it is comp
 
 * Host machine running Windows or Linux.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
-* Quartus Prime Pro version 26.1 (with NIOS-V license)
+* Quartus Prime Pro version 26.1 
+* Licenses : 
+   * NIOS-V free license
+   * CSI-2 and DSI-2 free licenses
+   * Video and Vision Processing IP evaluation License
+   * Synaptic Labs xSPI IP [License](https://synaptic-labs.com/trial-ip-request/) 
 * Ashling RiscFree IDE for Intel FPGAs 26.1, if modifying software
-* Synaptic Labs xSPI IP [License](https://synaptic-labs.com/trial-ip-request/)
 
 ## Build the Reference Design
 
-### Open a niosv shell. 
+### Open a niosv command shell. 
 
 For Windows: Start --> Altera 26.1.xx Pro Edition --> Nios V Command Shell.
 
@@ -152,16 +150,16 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 
 ### Set up the Environment
 
-        $ sudo rm -rf agilex_5
-        $ mkdir agilex_5
-        $ cd agilex_5
+        $ sudo rm -rf agilex_3
+        $ mkdir agilex_3
+        $ cd agilex_3
         $ export TOP_FOLDER=`pwd`
 
 ### Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone https://github.com/ArrowElectronics/refdes-agilex5
-        $ cd refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes
+        $ git clone https://github.com/ArrowElectronics/refdes-agilex3
+        $ cd refdes-agilex5/axc3000/csi2_dsi2_refdes
 
 ### Build the Software
 
@@ -171,32 +169,43 @@ Create the User BSP
 
         niosv-bsp \
           --create \
+          --quartus-project=./quartus/axc3000_mipi_top.qpf \
           --qsys=./quartus/top_system.qsys \
-          --quartus-project=./quartus/falcon_mipi_pip.qpf \
           --type=hal \
+          --cmd="add_section_mapping .bss niosv_system_0_onchip_memory" \
+          --cmd="add_section_mapping .heap niosv_system_0_onchip_memory" \
+          --cmd="add_section_mapping .rodata niosv_system_0_onchip_memory" \
+          --cmd="add_section_mapping .rwdata niosv_system_0_onchip_memory" \
+          --cmd="add_section_mapping .stack niosv_system_0_onchip_memory" \
+          --cmd="add_section_mapping .text niosv_system_0_onchip_memory" \
+          --cmd="add_section_mapping .exceptions niosv_system_0_onchip_memory" \
           ./software/mipi_bsp/settings.bsp
+
+        niosv-bsp -g ./software/mipi_bsp/settings.bsp
 
 Create the project
 
-        niosv-app\
-          --bsp_dir=software/mipi_bsp\
-          --app_dir=software/mipi_app\
-          --srcs=software/mipi_app/niosv_mipi_mira220.c\
-          --srcs=software/mipi_app/Mira220_setup.h 
+        niosv-app \
+          --bsp_dir=./software/mipi_bsp \
+          --app_dir=./software/mipi_app \
+          --srcs=./software/mipi_app/niosv_mipi_mira220.c
+          --srcs=software/mipi_app/Mira220_1200Mbps_1280x800x30fps_inits.h 
+
+
 
 
 Create the project Makefile
 
         cmake \
           -G "Unix Makefiles" \
-          -DCMAKE_BUILD_TYPE=Debug\
-          -B software/mipi_app/build/Debug\
+          -DCMAKE_BUILD_TYPE=release \
+          -B software/mipi_app/build/release \
           -S software/mipi_app
 
 Build the project
 
         cmake \
-          --build software/mipi_app/build/Debug
+          --build software/mipi_app/build/release
 
 
 
@@ -205,18 +214,28 @@ Build the project
 
 Compile the Quartus project
 
-        quartus_sh --flow compile quartus/falcon_mipi_pip
+        quartus_sh --flow compile quartus/axc3000_mipi_top
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5_falcon/falcon_mipi_pip_26.1/output_files/falcon_mipi_pip.sof
+* agilex_3/refdes-agilex3/axc3000/AXC3000_CSI2_DSI2_26.1/output_files/axc3000_mipi_top.sof
 
 ### Create the QSPI Flash Image
 
-        quartus_pfg -c quartus/output_files/falcon_mipi_pip.sof quartus/output_files/falcon_mipi_pip.jic -o device=MT25QU256 -o flash_loader=A5EE013BB23BE6SCS -o mode=ASX4
+        quartus_pfg \
+          -c quartus/output_files/axc3000_mipi_top.sof \
+          -o device=MT25QU256 -o flash_loader=A3CY100BM16AE7S -o mode=ASX4 \
+          quartus/output_files/axc3000_mipi_top.jic
+
  
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5_falcon/falcon_mipi_pip_26.1/output_files/falcon_mipi_pip.jic
+* agilex_3/refdes-agilex3/axc3000/AXC3000_CSI2_DSI2_26.1/output_files/axc3000_mipi_top.jic
+
+
+### Program the JIC image in the QSPI Flash
+
+        quartus_pgm -c 1 -m jtag -o "pvbi;quartus/output_files/axc3000_mipi_top.jic@1"
+
 
 <br>  
 
