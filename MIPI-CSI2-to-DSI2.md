@@ -59,7 +59,7 @@ The following components are required for the demo:
 
 * Connect jumper wires to the AXC3000 5V/GND MKR header pins
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/axc3000_wires.png" width="500" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/axc3000_wires.png" width="300" hspace="20"/><br>
 
 * Connect 15-pin FPC to the LCD panel with conductors facing up 
 
