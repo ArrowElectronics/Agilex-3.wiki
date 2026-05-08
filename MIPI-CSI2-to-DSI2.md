@@ -53,8 +53,16 @@ The following components are required for the demo:
 * Plug the USB Cable into the LCD display USB-C port
 * Connect jumper wires between to LCD 5V/GND header pins
 * Connect 15-pin FPC to the LCD panel with conductors facing up 
+* Plug the USB Cable into the LCD display USB-C port
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/dsi_wires.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/dsi_wires.png" width="500" hspace="20"/><br>
+
+* Connect jumper wires to the AXC3000 5V/GND MKR header pins
+
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/axc3000_wires.png" width="500" hspace="20"/><br>
+
+* Connect 15-pin FPC to the LCD panel with conductors facing up 
+
 
 * Connect the Mira220 camera to CRUVI adapter TEI0278 "Camera" connector via 15-pin FPC
 
