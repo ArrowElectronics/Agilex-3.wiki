@@ -43,7 +43,7 @@ The following components are required for the demo:
 * AXC3000 (TEI0131) development board,
 * USB C Cable
 * 2x jumper wires
-* ams OSRAM Mira220 camera
+* ams OSRAM Mira220 camera Kit "Mira220_RGB_mini_SB" (with lens) 
 * Waveshare 8" 1280x800 DSI LCD display
 
 
@@ -59,10 +59,15 @@ The following components are required for the demo:
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/axc3000_wires.png" width="300" hspace="20"/><br>
 
+* Connect a 15-pin FPC to the Mira220 camera with the conductor side facing the camera PCB 
+
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/camera_cable.png" width="200" hspace="20"/><br>
+
 * Connect the Mira220 camera to CRUVI adapter TEI0278 "Camera" connector via 15-pin FPC
 * Connect the LCD Panel to the CRUVI adapter TEI0278 "Display" connector via 15-pin FPC
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2.png" width="700" hspace="20"/><br>
+
 
 
 <br>
