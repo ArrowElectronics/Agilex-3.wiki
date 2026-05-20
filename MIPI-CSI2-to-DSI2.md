@@ -234,13 +234,13 @@ Create the project Makefile
         cmake \
           -G "Unix Makefiles" \
           -DCMAKE_BUILD_TYPE=release \
-          -B software/mipi_app/build/release \
+          -B software/mipi_app/build/Debug\
           -S software/mipi_app
 
 Build the project
 
         cmake \
-          --build software/mipi_app/build/release
+          --build software/mipi_app/build/Debug
 
 
 
@@ -249,7 +249,7 @@ Build the project
 
 Compile the Quartus project
 
-        quartus_sh --flow compile quartus/axc3000_mipi_top
+        quartus_sh --flow compile axc3000_mipi_top
 
 The following file is created:
 * agilex_3/refdes-agilex3/axc3000/AXC3000_CSI2_DSI2_26.1/output_files/axc3000_mipi_top.sof
@@ -257,9 +257,9 @@ The following file is created:
 ### Create the QSPI Flash Image
 
         quartus_pfg \
-          -c quartus/output_files/axc3000_mipi_top.sof \
+          -c output_files/axc3000_mipi_top.sof \
           -o device=MT25QU256 -o flash_loader=A3CY100BM16AE7S -o mode=ASX4 \
-          quartus/output_files/axc3000_mipi_top.jic
+          output_files/axc3000_mipi_top.jic
 
  
 
@@ -269,7 +269,7 @@ The following file is created:
 
 ### Program the JIC image in the QSPI Flash
 
-        quartus_pgm -c 1 -m jtag -o "pvbi;quartus/output_files/axc3000_mipi_top.jic@1"
+        quartus_pgm -c 1 -m jtag -o "pvbi;output_files/axc3000_mipi_top.jic@1"
 
 
 <br>  
