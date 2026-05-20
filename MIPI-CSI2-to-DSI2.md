@@ -96,7 +96,7 @@ The following components are required for the demo:
 * Connect the Mira220 camera to CRUVI adapter TEI0278 "Camera" connector via 15-pin FPC
 * Connect the LCD Panel to the CRUVI adapter TEI0278 "Display" connector via 15-pin FPC
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/TEI-0278_connect.png" width="700" hspace="20"/><br><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/TEI-0278_connect.png" width="200" hspace="20"/><br><br>
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2.png" width="700" hspace="20"/><br>
 
