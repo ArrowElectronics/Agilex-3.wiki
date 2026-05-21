@@ -98,8 +98,6 @@ The following components are required for the demo:
 
 The reference design includes a .sof and .jic configuration files in the output_files sub-folder
 
-The .sof is for configuring the FPGA directly, where the .jic is for programming the configuration in the QSPI.
-
 The programming can be done by either using the Quartus Programmer tool, or via the command line using the Nios-V Command Shell
 
 [Command Line Programming](#Configure-the-FPGA)
@@ -217,8 +215,7 @@ Create the project Makefile
 
 Build the project
 
-        cmake \
-          --build software/mipi_app/build/Debug
+        cmake --build software/mipi_app/build/Debug
 
 
 
@@ -244,13 +241,7 @@ The following file is created:
 The following file is created:
 * agilex_3/refdes-agilex3/axc3000/AXC3000_CSI2_DSI2_26.1/output_files/axc3000_mipi_top.jic
 
-### Configure the FPGA
-
-The FPGA can be programmed by either downloading the .sof into the fabric, or programming the .jic in the QSPI. Insteructions for both methods are below:
-
-#### Program the SOF into the FPGA
-
-        quartus_pgm -c 1 axc3000_mipi_top.cdf -m jtag -o output_files/axc3000_mipi_top.sof
+### Configure the QSPI
 
 #### Program the JIC image in the QSPI Flash
 
