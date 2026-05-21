@@ -15,13 +15,13 @@ This _Quick Start Guide_ describes the architecture of this reference design. It
 
 ## Overview
 
-This reference design demonstrates the Agilex-3 MIPI capabilities. Video from the ams OSRAM Mira220 camera enters the Agilex-3 via the MIPI CSI-2 and goes though a few Video ISP modules and gets triple-buffered in a pseudoRAM. From there is is read, passes through more Video ISP and MIPI DSI-2, on its way to the DSI LCD panel.
+This reference design demonstrates the Agilex-3 MIPI capabilities. Video from the ams OSRAM Mira220 camera enters the Agilex-3 via the MIPI DPHY/CSI-2 and goes though a few Video ISP modules and gets triple-buffered in a hyperRAM. From there it is read, passes through more Video ISP and MIPI DSI-2/DPHY, on its way to the DSI LCD panel.
 
-In addition to live video, touching the screen displays a yellow frame at the finger position. As the user moves the finger on the screen, the yellow frame tracks it.
+In addition to live video, touching the screen displays a yellow frame at the finger position.
 
 ## Theory of Operation
 
-The Mira220 is initialized to generate 1280x800 image at 30fps. MIPI camera data enters the Agilex-3 via the hard DPHY IP then enters the CSI-2 RX IP to be processed and sent out as an axi video streaming interface. It passes through White Balance and Demosaic IP to convert 12-bit Bayer to 24-bit RGB as 4 pixels in parallel. Since the pseudoRAM is 16MB and its controller is limited to 100MHz operation in evaluation mode, the video data needs to be scaled down. The scaling is done to 640x400 arbitrarily. From there the Video Frame Writer stores the frame in 3 rolling buffers (in the pseudoRAM).
+The Mira220 is initialized to generate 1280x800 image at 30fps, in RAW12 format over 2 data lanes running at 1200Mbps. MIPI camera data enters the Agilex-3 via the hard DPHY IP then goes thorough the CSI-2 RX IP to be processed and sent out as an axi4 video streaming interface. It passes through a minimal set of Video ISP blocks, namely the White Balance Correction IP and the Demosaic IP which converts the 12-bit Bayer to 24-bit RGB per pixel and flow as 4 pixels in parallel. The axi4 streaming data enters a Scaler IP which reduces the resolution to 640x400. From there the Video Frame Writer stores the frame in 3 rolling buffers (in the hyperRAM).
 <br>
 
 On the output side, the Video Frame Reader IP reads image data from the pseudoRAM as 1 pixel in parallel, it goes through scaling up to regain the 1280x800 resolution. A mixer is used to allow the yellow frame overlay to occur, and a Test Pattern Generator for debug purposes, to be mixed in onto the displayed background image. The DSI-2 expects streaming data to be in "Full" variant, so a protocol converter IP is used to make that conversion. The DSI-2 takes the streaming video and applies user-programmed timing parameters to get a 1280x800 @60fps display on the DSI panel.
@@ -34,36 +34,22 @@ In addition to setting up IP blocks in the Platform Designer tool, the user stil
 
 <br>
 
-The DSI timing is important and should match DSI LCD panel needs. The diagram below shows how parameter settings map into the video frame.
-
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/dsi_framing.png" width="500" hspace="20"/><br>
-
-The timing diagrams below show how these parameters map into the video timing diagram.
-
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/dsi_timing.png" width="500" hspace="20"/><br>
-
-
-<br>
-
 ### Block diagram.
 
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2_block_diagram.png" width="700" hspace="20"/><br>
 
-
-The reference design includes
+The reference design includes:
 
 * Nios&reg; V/m Microcontroller
-* Onchip RAM (64KB)
-* DDR4 memory
+* Onchip RAM (96KB)
+* 128Mb hyperRAM memory
 * System ID peripheral
 * Mailbox Client
 * MIPI DPHY/CSI2
 * Video & Vision Processing IP
 * Push-Button
-* 2x RGB LED
+* RGB LED
 * Light Weight UART
-
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2_block_diagram.png" width="700" hspace="20"/><br>
-
 
 
 ## Configure the Board for the Demo
@@ -73,6 +59,8 @@ The following components are required for the demo:
 * AXC3000 (TEI0131) development board,
 * USB C Cable
 * 2x jumper wires
+* 15-pin FPC cable, 10-15 inches for Camera
+* 15-pin FPC cable, 6 inches for LCD Panel
 * ams OSRAM Mira220 camera Kit "Mira220_RGB_mini_SB" (with lens) 
 * Waveshare 8" 1280x800 DSI LCD display
 
@@ -80,21 +68,21 @@ The following components are required for the demo:
 ### Assemble the Hardware
 
 * Plug the USB Cable into the LCD display USB-C port
-* Connect jumper wires to the LCD 5V/GND header pins
-* Connect 15-pin FPC cable to the LCD panel with conductors facing up 
+* Connect the jumper wires to the LCD 5V and GND header pins
+* Connect the 15-pin FPC cable to the LCD panel with conductors facing up 
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/dsi_wires.png" width="500" hspace="20"/><br>
 
-* Connect jumper wires to the AXC3000 5V/GND MKR header pins, which provides it with 5V from the LCD panel
+* Connect the jumper wires to the AXC3000 matching 5V and GND MKR header pins, which provides it with 5V from the LCD panel
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/axc3000_wires.png" width="300" hspace="20"/><br>
 
-* Connect a 15-pin FPC to the Mira220 camera with the conductor side facing the camera PCB 
+* Connect the 15-pin FPC to the Mira220 camera with the conductor side facing the camera PCB 
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/camera_cable.png" width="200" hspace="20"/><br>
 
-* Connect the Mira220 camera to CRUVI adapter TEI0278 "Camera" connector via 15-pin FPC
-* Connect the LCD Panel to the CRUVI adapter TEI0278 "Display" connector via 15-pin FPC
+* Connect the Mira220 camera to the CRUVI adapter TEI0278 "Camera" connector via its 15-pin FPC
+* Connect the LCD Panel to the CRUVI adapter TEI0278 "Display" connector via its 15-pin FPC
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/TEI-0278_connect.png" width="200" hspace="20"/><br><br>
 
@@ -106,35 +94,13 @@ The following components are required for the demo:
 
 ## Flash the FPGA Configuration File
 
-* Download the FPGA jic image [axe5000_top.jic](https://axe5000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/axe5000_top.jic)
+The reference design includes a .sof and .jic configuration files in the output_files sub-folder
 
-Open the Quartus Programmer
+The .sof is for configuring the FPGA directly, where the .jic is for programming the configuration the QSPI.
 
-        $ Tools --> Programmer
+The programming can be done by either using the Quartus Programmer tool, or via the Nios-V Command Shell
 
-Add JTAG Hardware. If the Hardware Setup has 'No hardware'
-
- <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/blaster_setup.png" width="400" hspace="20"/><br>
-
-        $ Press the Hardware Setup button
-        $ Double click USB Blaster III. Press Close
-
- <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/add_hardware.png" width="400" hspace="20"/><br>
-
-### Flash the QSPI device
-
-Select the A5EC008BM16A device in the topology diagram
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/select_device.png" width="400" hspace="20"/><br>
-
-        $ Edit --> Change File. Select axe5000_top.jic
-        $ Click the 'Program/Configure' check box.
-        $ Processing --> Start
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/program_configure.png" width="400" hspace="20"/><br>
-
-
-This will take up to a minute to complete.
+[Programming Commands](#Configure-the-FPGA)
 
 ## Run the Demo
 
@@ -268,6 +234,11 @@ The following file is created:
 The following file is created:
 * agilex_3/refdes-agilex3/axc3000/AXC3000_CSI2_DSI2_26.1/output_files/axc3000_mipi_top.jic
 
+### Configure the FPGA
+
+### Program the SOF into the FPGA
+
+        quartus_pgm -c 1 axc3000_mipi_top.cdf -m jtag -o output_files/axc3000_mipi_top.sof
 
 ### Program the JIC image in the QSPI Flash
 
