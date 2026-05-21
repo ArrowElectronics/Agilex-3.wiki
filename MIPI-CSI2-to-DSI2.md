@@ -122,7 +122,7 @@ Pressing push-button S2 cycles through 9 steps of camera exposure settings. The 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/axe5000_s1_s2.png" width="400" hspace="20"/><br>
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/user_app.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/terminal_commands.png" width="400" hspace="20"/><br>
 
 ## Build Instructions
 
