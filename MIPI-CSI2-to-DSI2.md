@@ -98,11 +98,11 @@ The following components are required for the demo:
 
 The reference design includes a .sof and .jic configuration files in the output_files sub-folder
 
-The .sof is for configuring the FPGA directly, where the .jic is for programming the configuration the QSPI.
+The .sof is for configuring the FPGA directly, where the .jic is for programming the configuration in the QSPI.
 
-The programming can be done by either using the Quartus Programmer tool, or via the Nios-V Command Shell
+The programming can be done by either using the Quartus Programmer tool, or via the command line using the Nios-V Command Shell
 
-[Programming Commands](#Configure-the-FPGA)
+[Command Line Programming](#Configure-the-FPGA)
 
 ## Run the Demo
 
