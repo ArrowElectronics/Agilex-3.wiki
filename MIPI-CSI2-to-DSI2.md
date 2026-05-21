@@ -175,7 +175,7 @@ Create the User BSP
         niosv-bsp \
           --create \
           --quartus-project=axc3000_mipi_top.qpf \
-          --qsys=.top_system.qsys \
+          --qsys=top_system.qsys \
           --type=hal \
           --cmd="add_section_mapping .bss niosv_system_0_onchip_memory" \
           --cmd="add_section_mapping .heap niosv_system_0_onchip_memory" \
@@ -193,8 +193,8 @@ Create the project
         niosv-app \
           --bsp_dir=./software/mipi_bsp \
           --app_dir=./software/mipi_app \
-          --srcs=./software/mipi_app/niosv_mipi_mira220.c
-          --srcs=software/mipi_app/Mira220_1200Mbps_1280x800x30fps_inits.h 
+          --srcs=./software/mipi_app/niosv_mipi_mira220.c \
+          --srcs=./software/mipi_app/Mira220_1200Mbps_1280x800x30fps_inits.h 
 
 
 
@@ -203,7 +203,7 @@ Create the project Makefile
 
         cmake \
           -G "Unix Makefiles" \
-          -DCMAKE_BUILD_TYPE=release \
+          -DCMAKE_BUILD_TYPE=Debug\
           -B software/mipi_app/build/Debug\
           -S software/mipi_app
 
