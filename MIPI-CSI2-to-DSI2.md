@@ -174,8 +174,8 @@ Create the User BSP
 
         niosv-bsp \
           --create \
-          --quartus-project=./quartus/axc3000_mipi_top.qpf \
-          --qsys=./quartus/top_system.qsys \
+          --quartus-project=axc3000_mipi_top.qpf \
+          --qsys=.top_system.qsys \
           --type=hal \
           --cmd="add_section_mapping .bss niosv_system_0_onchip_memory" \
           --cmd="add_section_mapping .heap niosv_system_0_onchip_memory" \
