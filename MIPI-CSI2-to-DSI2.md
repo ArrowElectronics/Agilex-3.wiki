@@ -56,8 +56,10 @@ The reference design includes:
 
 The following components are required for the demo:
 
-* AXC3000 (TEI0131) development board,
-* USB C Cable
+* AXC3000 (TEI0131) development board
+* TEI0278-01 CRUVI to MIPI adapter
+* USB C Cable to power the LCD panel
+* USB C Cable to configure Agilex-3 on AXC3000 board
 * 2x jumper wires
 * 15-pin FPC cable, 10-15 inches for Camera
 * 15-pin FPC cable, 6 inches for LCD Panel
