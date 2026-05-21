@@ -106,15 +106,21 @@ The programming can be done by either using the Quartus Programmer tool, or via 
 
 ## Run the Demo
 
-### Open a terminal
+The demo runs without using a terminal for user interaction, but it is optional to perform other tasks.
 
+### (Optional) Open a terminal
+
+         $ Connect a USB-C cable between the AXC3000 board and a PC
          $ Open Tera-Term or equivalent terminal program
-         $ set its baud rate to 115200
-         $ Press the S1 button to configure the FPGA
+         $ Select the proper COM port
+         $ set its baud rate to 115200, and launch it
+         $ Press the S1 button to configure the FPGA from the pre-programmed QSPI
+
+The program displays Red then Green then Blue on the RGB LED D2. These indicate the different stages of the initialization and run process. If the RGB color stops at Red or Green, then there is a problem. The terminal displays any error messages. 
+
+Pressing push-button S2 cycles through 9 steps of camera exposure settings. The exposure is set to level 6 by default.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/axe5000_s1_s2.png" width="400" hspace="20"/><br>
-
-Initially, the code displays 16 different colors on the RGB LED. Once it is complete, it reads the System ID peripheral and displays it. It is then held in a while loop forever. Press S2 to invoke the Interrupt Service Routine (ISR) to change the LED color.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/user_app.png" width="400" hspace="20"/><br>
 
@@ -169,6 +175,8 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 ### Build the Software
 
 #### Create the User Application
+
+***NOTE:*** The "\\" is not accepted by the Nios-v Command Shell because the is a \<CR\> character following it. The "\\" is used for clarity, but a Linux bash terminal accepts it.
 
 Create the User BSP
 
@@ -238,11 +246,13 @@ The following file is created:
 
 ### Configure the FPGA
 
-### Program the SOF into the FPGA
+The FPGA can be programmed by either downloading the .sof into the fabric, or programming the .jic in the QSPI. Insteructions for both methods are below:
+
+#### Program the SOF into the FPGA
 
         quartus_pgm -c 1 axc3000_mipi_top.cdf -m jtag -o output_files/axc3000_mipi_top.sof
 
-### Program the JIC image in the QSPI Flash
+#### Program the JIC image in the QSPI Flash
 
         quartus_pgm -c 1 -m jtag -o "pvbi;output_files/axc3000_mipi_top.jic@1"
 
