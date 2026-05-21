@@ -251,4 +251,4 @@ The following file is created:
 
 ***
 
-**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform#table-of-contents)**  
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-3/wiki/Agilex-3-AXC3000-Development-Platform#table-of-contents)**  
