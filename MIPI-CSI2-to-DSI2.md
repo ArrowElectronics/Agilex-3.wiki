@@ -172,7 +172,7 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 ### Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone -b QPDS26.1_QPDS_REL_PR https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
+        $ git clone -b QPDS26.1_REL_AGILEX3_REFDES https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
         $ cd refdes-agilex3/axc3000/csi2_dsi2_refdes
 
 ### Build the Software
