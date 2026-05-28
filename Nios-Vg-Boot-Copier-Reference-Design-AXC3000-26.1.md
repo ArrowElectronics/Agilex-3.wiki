@@ -296,7 +296,7 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 
 ### Clone the repository
 
-        $ git clone https://github.com/ArrowElectronics/refdes-agilex3
+        $ git clone -b QPDS26.1_REL_AGILEX3_REFDES https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
         $ cd refdes-agilex3/axc3000/niosv_qspi_hyperram_refdes
 
 ### Build the Software
