@@ -96,7 +96,7 @@ The following components are required for the demo:
 
 ## Flash the FPGA Configuration File
 
-Download the FPGA jic image [axc3000_top.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/axc3000_mipi_top.jic)
+Download the FPGA jic image [axc3000_mipi_top.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/axc3000_mipi_top.jic)
 
 ### Open a niosv command shell.
 For Windows: Start --> Altera 26.1.xx Pro Edition --> Nios V Command Shell.
