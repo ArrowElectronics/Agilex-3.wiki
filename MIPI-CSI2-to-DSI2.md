@@ -98,9 +98,16 @@ The following components are required for the demo:
 
 The reference design includes a .sof and .jic configuration files in the output_files sub-folder
 
-The programming can be done by either using the Quartus Programmer tool, or via the command line using the Nios-V Command Shell
+Download the FPGA jic image [axc3000_top.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/axc3000_mipi_top.jic)
 
-[Command Line Programming](#Configure-the-FPGA)
+### Open a niosv command shell.
+For Windows: Start --> Altera 26.1.xx Pro Edition --> Nios V Command Shell.
+
+For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
+
+### Program the JIC image in the QSPI Flash
+
+        quartus_pgm -c 1 -m jtag -o "pvbi;output_files/axc3000_mipi_top.jic"
 
 ## Run the Demo
 
