@@ -167,14 +167,14 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 ### Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone https://github.com/ArrowElectronics/refdes-agilex3
+        $ git clone -b QPDS26.1_QPDS_REL_PR https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
         $ cd refdes-agilex3/axc3000/csi2_dsi2_refdes
 
 ### Build the Software
 
 #### Create the User Application
 
-***NOTE:*** The "\\" is not accepted by the Nios-v Command Shell because the is a \<CR\> character following it. The "\\" is used for clarity, but a Linux bash terminal accepts it.
+***NOTE:*** The "\\" is not accepted by the Nios-v Command Shell because there is a \<CR\> character following it. The "\\" is used for clarity, but a Linux bash terminal accepts it.
 
 Create the User BSP
 
