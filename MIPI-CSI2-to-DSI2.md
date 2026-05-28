@@ -96,8 +96,6 @@ The following components are required for the demo:
 
 ## Flash the FPGA Configuration File
 
-The reference design includes a .sof and .jic configuration files in the output_files sub-folder
-
 Download the FPGA jic image [axc3000_top.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/axc3000_mipi_top.jic)
 
 ### Open a niosv command shell.
