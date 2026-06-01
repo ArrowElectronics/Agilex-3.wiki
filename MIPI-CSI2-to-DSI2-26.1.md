@@ -105,7 +105,8 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 
 ### Program the JIC image in the QSPI Flash
 
-        quartus_pgm -c 1 -m jtag -o "pvbi;output_files/axc3000_mipi_top.jic"
+Follow the instructions in [Program the JIC File
+](https://github.com/ArrowElectronics/Agilex-3/wiki/MIPI-CSI2-to-DSI2-26.1/_edit#configure-the-qspi)
 
 ## Run the Demo
 
@@ -250,7 +251,21 @@ The following file is created:
 
 #### Program the JIC image in the QSPI Flash
 
-        quartus_pgm -c 1 -m jtag -o "pvbi;output_files/axc3000_mipi_top.jic@1"
+Open the Quartus Programmer
+
+        $ Tools --> Programmer
+
+Add JTAG Hardware. If the Hardware Setup has 'No hardware'
+
+        $ Press the Hardware Setup button
+        $   Double click USB Blaster III, then Press Close
+        $ Select the FPGA image and click on the **Change File...** button, 
+        $   Navigate to the **output_files/falcon_mipi_pip.jic** file and select it
+        $ Check the **Program/Configure** box on the .jic row
+        $ Click the Start Button
+
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2_programmer.png" width="500" hspace="20"/><br>
+
 
 
 <br>  
