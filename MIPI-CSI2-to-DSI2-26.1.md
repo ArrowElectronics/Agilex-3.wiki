@@ -98,15 +98,10 @@ The following components are required for the demo:
 
 Download the FPGA jic image [axc3000_mipi_top.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/axc3000_mipi_top.jic)
 
-### Open a niosv command shell.
-For Windows: Start --> Altera 26.1.xx Pro Edition --> Nios V Command Shell.
-
-For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
-
 ### Program the JIC image in the QSPI Flash
 
 Follow the instructions in [Program the JIC File
-](https://github.com/ArrowElectronics/Agilex-3/wiki/MIPI-CSI2-to-DSI2-26.1/_edit#configure-the-qspi)
+](#configure-the-qspi)
 
 ## Run the Demo
 
