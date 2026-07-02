@@ -4,7 +4,6 @@ The AXC3000 is delivered with the Accelerometer/Temperature/Power Reference desi
 
 1. Review the [Development Kit Contents](https://github.com/ArrowElectronics/Agilex-3/wiki/Notes-for-AXC3000#development-kit-contents) list to determine which additional equipment is required to utilize this platform.
 1. Visit the [Developer Documentation](https://github.com/ArrowElectronics/Agilex-3/wiki/Agilex-3-AXC3000-Development-Platform#developer-documentation) page.
-1. Install the [UART device drivers](https://ftdichip.com/drivers/d2xx-drivers/)
 1. Windows only. Install git. 
     1. Open a PowerShell. 
     1. winget install --id Git.Git -e --source winget
