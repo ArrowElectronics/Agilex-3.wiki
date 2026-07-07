@@ -57,7 +57,7 @@ The reference design includes:
 The following components are required for the demo:
 
 * AXC3000 (TEI0131) development board
-* TEI0278-01 CRUVI to MIPI adapter
+* [TEC0278-01](https://www.arrow.com/en/products/tec0278-01/trenz-electronic-gmbh.html) CRUVI to MIPI adapter
 * USB C Cable to power the LCD panel
 * USB C Cable to configure Agilex-3 on AXC3000 board
 * 2x jumper wires
@@ -268,3 +268,4 @@ Add JTAG Hardware. If the Hardware Setup has 'No hardware'
 ***
 
 **[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-3/wiki/Agilex-3-AXC3000-Development-Platform#table-of-contents)**  
+[TEC0278-01](https://www.arrow.com/en/products/tec0278-01/trenz-electronic-gmbh.html)
