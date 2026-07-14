@@ -241,7 +241,7 @@ To validate the design, the AXC3000 board is connected to the DSI LCD panel via 
 
 - Insert the TEC0278-01 CRUVI adapter into the AXC3000 receptacle and tighten the provided screw.
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/tec0278.png" width="300" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/tec0278.png" width="400" hspace="20"/><br>
 
 - Connect the 5V and GND header on the DSI LCD panel to the 5V and GND terminals present on the MKR connector of the AXC3000. A 4-pin single-row header needs to be soldered by the user, in order for this connection to be possible.
 - Connect a USB-C to USB-C cable to the USB-C connector on the DSI LCD panel.
