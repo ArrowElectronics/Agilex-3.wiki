@@ -105,7 +105,7 @@ The mipi_dsi2 module is configured for 24-bit RGB data, with 1280 pixels per lin
 
 The mipi_dsi2 does not get any further initialization by the NIOS-V.
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/dsi2_timing.png" width="500" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/dsi2_timing.png" width="800" hspace="20"/><br>
 
 Other calculations are done as follows:
 
@@ -131,7 +131,7 @@ The niosv_system holds the NIOS-V /m variant soft processor, along with a few pe
 
 These peripherals are:
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/niosv_system.png" width="500" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/niosv_system.png" width="400" hspace="20"/><br>
 
 onchip_memory : This is 96KB onchip SRAM, made up of M20K memory blocks, to hold NIOS-V execution code.,
 
