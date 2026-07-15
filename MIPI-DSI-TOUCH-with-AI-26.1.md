@@ -251,7 +251,7 @@ For Linux: Open a shell and then enter niosv-shell at the prompt.
 
         $ cd $TOP_FOLDER
         $ git clone -b QPDS26.1_REL_AGILEX3_REFDES https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
-        $ cd refdes-agilex3/axc3000/axc3000_dsi_touch_ai_refdes
+        $ cd refdes-agilex3/axc3000/dsi2_touch_ai_refdes
 
 ### Build the Software
 
@@ -309,7 +309,7 @@ The following file is created:
  
 
 The following file is created:
-* agilex_3/refdes-agilex3/axc3000/axc3000_dsi_touch_ai_refdes/output_files/axc3000_dsi_touch.jic
+* agilex_3/refdes-agilex3/axc3000/dsi2_touch_ai_refdes/output_files/axc3000_dsi_touch.jic
 
 <br>  
 
