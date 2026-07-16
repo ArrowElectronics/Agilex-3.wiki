@@ -33,7 +33,7 @@ The user draws a digit between 0 and 9, with their finger, on the left half of t
 
 To see how the MNIST engine was created, refer to the [Altera Workshops](https://github.com/ArrowElectronics/altera_workshops) under axc3000/OneWare_AI_lab.
 
-The one_ai_module operates on a frame buffer of 128x128, so the NIOS-V copies the left side of the video frame buffer (320x400) and scales it into a 28x128 onchip memory buffer to be acted on by the MNIST engine.
+The one_ai_module operates on a frame buffer of 128x128, so the NIOS-V copies the left side of the video frame buffer (320x400) and scales it into a 128x128 onchip memory buffer to be acted on by the MNIST engine.
 
 <br>
 
