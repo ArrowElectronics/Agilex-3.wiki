@@ -78,7 +78,7 @@ Due to the condensed video frame buffer size, RGB data needs to be scaled up by 
 
 ### 2.2.3  Mixer
 
-The Mixer has 8 input sources which can be mixed together to draw on the LCD screen. Input 0 is the default video stream, which we call the background. After each handwriting event, the buffer gets altered, so the user can press the “CLEAR SCREEN” on-screen touch button to re-initialize the frame buffer to it black and white halves.
+The Mixer has 8 input sources which can be mixed together to draw on the LCD screen. Input 0 is the default video stream, which we call the background. After each handwriting event, the buffer gets altered, so the user can press the “CLEAR SCREEN” on-screen touch button to re-initialize the frame buffer to its black and white halves.
 
 Input 1 is a Test Pattern Generator that gets initialized by the NIOS-V to generate 8 color bars filling the entire screen, on demand, from a user input into a terminal emulator.
 
