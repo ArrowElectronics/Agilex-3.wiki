@@ -250,7 +250,7 @@ For Linux: Open a shell and then enter niosv-shell at the prompt.
 ### Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone -b QPDS26.1_REL_AGILEX3_REFDES https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
+        $ git clone -b QPDS26.1_REL_AGILEX3_REFDES_AI_TOUCH https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
         $ cd refdes-agilex3/axc3000/dsi2_touch_ai_refdes
 
 ### Build the Software
