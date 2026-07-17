@@ -219,6 +219,7 @@ This will take a few seconds to complete.
 
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
+| GHRD | [https://github.com/ArrowElectronics/refdes-agilex3](https://github.com/ArrowElectronics/refdes-agilex3) | master | [QPDS26.1_REL_AGILEX3_REFDES_AI_TOUCH](https://github.com/ArrowElectronics/refdes-agilex3/releases/tag/QPDS26.1_REL_AGILEX3_REFDES_AI_TOUCH)/71879c887b50a4f636405b9adff06fbc4b612c1a |
 
 
 ### Prerequisites
