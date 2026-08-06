@@ -135,7 +135,7 @@ Pressing push-button S2 cycles through 9 steps of camera exposure settings. The 
 
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
-| GHRD | [https://github.com/ArrowElectronics/refdes-agilex3](https://github.com/ArrowElectronics/refdes-agilex3) | master | [QPDS26.1_REL_AGILEX3_REFDES](https://github.com/ArrowElectronics/refdes-agilex3/releases/tag/QPDS26.1_REL_AGILEX3_REFDES)/d8216b8ce7b41e912fec688bc8152cdec09ceebb |
+| GHRD | [https://github.com/ArrowElectronics/refdes-agilex3](https://github.com/ArrowElectronics/refdes-agilex3) | master | [QPDS26.1_REV1_REL_AGILEX3_REFDES](https://github.com/ArrowElectronics/refdes-agilex3/releases/tag/QPDS26.1_REV1_REL_AGILEX3_REFDES)/d8216b8ce7b41e912fec688bc8152cdec09ceebb |
 
 
 ### Prerequisites
@@ -168,7 +168,7 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 ### Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone -b QPDS26.1_REL_AGILEX3_REFDES https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
+        $ git clone -b QPDS26.1_REV1_REL_AGILEX3_REFDES https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
         $ cd refdes-agilex3/axc3000/csi2_dsi2_refdes
 
 ### Build the Software
