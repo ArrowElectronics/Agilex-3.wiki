@@ -63,7 +63,7 @@ The following components are required for the demo:
 * 2x jumper wires
 * 15-pin FPC cable, 10-15 inches for MIRA220 Camera, or 15-pin to 22-pin FPC cable for IMX477 Camera.
 * 15-pin FPC cable, 6 inches for LCD Panel
-* ams OSRAM Mira220 camera Kit "Mira220_RGB_mini_SB" (with lens), or Arducam IMX477 HQ Rapberry Pi Camera
+* ams OSRAM Mira220 camera Kit "Mira220_RGB_mini_SB" (with lens), or Arducam IMX477 HQ Raspberry Pi Camera
 * Waveshare 8" 1280x800 DSI LCD display
 
 
