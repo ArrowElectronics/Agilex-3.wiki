@@ -48,6 +48,7 @@ The reference design includes:
 * MIPI DPHY/CSI2
 * Video & Vision Processing IP
 * Push-Button
+* DIP Switches
 * RGB LED
 * Light Weight UART
 
@@ -85,6 +86,8 @@ The following components are required for the demo:
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/mira220_cable.png" width="200" hspace="20"/>
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/imx477_cable.png" width="250" hspace="20"/><br>
 </p>
+
+* Set the DIP switches to both ON for the IMX477 Camera, or both OFF for the MIRA220 Camera
 
 * Connect the camera to the CRUVI adapter TEI0278 "Camera" connector via its 15-pin end of an FPC cable
 * Connect the LCD Panel to the CRUVI adapter TEI0278 "Display" connector via its 15-pin FPC
