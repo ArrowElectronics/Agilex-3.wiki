@@ -36,7 +36,7 @@ In addition to setting up IP blocks in the Platform Designer tool, the user stil
 
 ### Block diagram.
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2_block_diagram.png" width="700" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/camera_dsi2_block_diagram.png" width="700" hspace="20"/><br>
 
 The reference design includes:
 
