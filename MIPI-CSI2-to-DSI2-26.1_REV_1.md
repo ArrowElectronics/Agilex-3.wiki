@@ -79,9 +79,12 @@ The following components are required for the demo:
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/axc3000_wires.png" width="300" hspace="20"/><br>
 
-* Connect the 15-pin FPC to the Mira220 camera, or 22-pin FPC to the IMX477 camera with the conductor side facing the camera PCB 
+* Connect the 15-pin FPC to the Mira220 camera with the conductor side facing the camera PCB, or 22-pin FPC to the IMX477 camera with the conductor side facing away from the camera PCB.
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/camera_cable.png" width="200" hspace="20"/><br>
+<p>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/mira220_cable.png" width="200" hspace="20"/>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/imx477_cable.png" width="250" hspace="20"/><br>
+</p>
 
 * Connect the camera to the CRUVI adapter TEI0278 "Camera" connector via its 15-pin end of an FPC cable
 * Connect the LCD Panel to the CRUVI adapter TEI0278 "Display" connector via its 15-pin FPC
