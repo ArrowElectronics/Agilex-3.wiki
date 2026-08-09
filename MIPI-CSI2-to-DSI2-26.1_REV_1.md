@@ -141,7 +141,7 @@ Pressing push-button S2 cycles through 9 steps of camera exposure settings. The 
 
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
-| GHRD | [https://github.com/ArrowElectronics/refdes-agilex3](https://github.com/ArrowElectronics/refdes-agilex3) | master | [QPDS26.1_REV1_REL_AGILEX3_REFDES](https://github.com/ArrowElectronics/refdes-agilex3/releases/tag/QPDS26.1_REV1_REL_AGILEX3_REFDES)/d8216b8ce7b41e912fec688bc8152cdec09ceebb |
+| GHRD | [https://github.com/ArrowElectronics/refdes-agilex3](https://github.com/ArrowElectronics/refdes-agilex3) | master | [QPDS26.1_REV1_REL_AGILEX3_REFDES](https://github.com/ArrowElectronics/refdes-agilex3/releases/tag/QPDS26.1_REV1_REL_AGILEX3_REFDES)/62c062464531a4c1f7cfa9b18b6f73fa4b41f6d3 |
 
 
 ### Prerequisites
