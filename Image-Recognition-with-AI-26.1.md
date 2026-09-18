@@ -41,7 +41,7 @@ The reference design includes:
 
 The project has 3 main subsystems. The clock_system which handles clock generation and reset functions, the niosv_system_0 which has the NIOS-V processor and few peripherals to drive the demo, and the mipi_system_0 which has the video components used in driving the DSI LCD panel.
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/pd_system_diagram.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/elcamino_pd_system_diagram.png" width="400" hspace="20"/><br>
 
 ### 2.1.1  Clock sub-system
 
@@ -60,7 +60,7 @@ The NIOS-V CPU is used to initialize most of the forementioned modules. The init
 
 In addition to all of the video elements in this design, the touch screen feature of the LCD panel is being used for user interaction.
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/dsi2_flow.png" width="800" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/elcamino_dsi2_flow.png" width="800" hspace="20"/><br>
 
 The “evaluation” version of the hyperRAM IP maxes out when using an image format of 640x480, so a format that correspond to half of the horizontal and half of the vertical (640x400) LCD panel resolution was chosen to be in the video frame buffer.
 
