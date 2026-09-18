@@ -84,13 +84,13 @@ Input 2 is a custom Verilog module (bl_button_160x100_0) that draws a 160x100 pi
 
 Input 3 is a custom Verilog module (clear_screen_160x100) that draws a 160x100 pixel “CLEAR SCREEN” button, allowing the user to restore the original black/white content of the frame buffer. in3 is always on. Its start coordinates are programmed by the NIOS-V.
 
-Input 4 is a custom Verilog module (oneware_160x100) that draws a 160x100 pixel “ONEWARE” button, allowing the user to start the One-ware MNIST AI engine to identify the handwriting, then the NIOS-V uses that output to select a digit to have input 7 draw on the right-hand side of the LCD panel. in4 is only active after the ONEWARE button is pressed. Clearing the screen turns in7 off.
+Input 4 is a custom Verilog module (elcamino_160x100) that draws a 160x100 pixel “el camino + logo” button, allowing the user to start the AI engine to identify the handwritten object, then the NIOS-V uses that output to print the object's name on the right-hand side of the LCD panel via text_box_0 (in5). 
 
-Input 5 is a VVP Text Box IP block that is created as 32 characters by 4 lines, using Font size 7. It is used to write the probability of the recognized digit on the bottom right side of the screen. Its start coordinates and contents are programmed by the NIOS-V.
+Input 5 is a VVP Text Box IP block that is created as 32 characters by 4 lines, using Font size 7. It is used to write the identified object's name along with the percent confidence on the right hand of the screen. Its start coordinates and contents are programmed by the NIOS-V.
 
-Input 6 is a VVP Text Box IP block that is created as 64 characters by 1 line, using Font size 7. It is used to label the 2 screen halves at the top of the display region. Its start coordinates and contents are programmed by the NIOS-V.
+Input 6 is a VVP Text Box IP block that is created as 32 characters by 1 line, using Font size 7. It is used to label the black screen half at the top of the display region. Its start coordinates and contents are programmed by the NIOS-V.
 
-Input 7 is a custom Verilog module (digit_textbox_tpg_0) that draws a 320x400 pixel digit (7-segment), having a line thickness of 60 pixels. When enabled by the NIOS-V, it occupied the entire white side of the screen. Alpha blending is used such that only the digits segments are visible on top of the white background.
+Input 7 is a custom Verilog module (oneware_logo_0) that draws a 192x40 pixel "ONE-ware logo" at the top of the white half of the LCD screen.
 
 The Mixer is operated in “Lite” variant because the custom IP blocks feeding its inputs do not pass any control data over the streaming interface.
 
