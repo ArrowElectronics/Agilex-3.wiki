@@ -259,6 +259,7 @@ For Linux: Open a shell and then enter niosv-shell at the prompt.
 Create the User BSP
 
         niosv-bsp -c -p=axc3000_dsi2_touch.qpf -s=top_system.qsys -t=hal \
+         --cmd="set_setting hal.make.cflags_optimization {-O3}" \
          --cmd="add_section_mapping .bss niosv_system_0_onchip_memory" \
          --cmd="add_section_mapping .heap niosv_system_0_onchip_memory" \
          --cmd="add_section_mapping .rodata niosv_system_0_onchip_memory" \
@@ -284,6 +285,7 @@ Create the project Makefile
         cmake \
           -G "Unix Makefiles" \
           -DCMAKE_BUILD_TYPE=Debug\
+          -DCMAKE_C_FLAGS="-O3" \
           -B software/mipi_app/build/Debug\
           -S software/mipi_app
 
@@ -299,7 +301,7 @@ Compile the Quartus project
         quartus_sh --flow compile axc3000_dsi2_touch
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5_falcon/falcon_mipi_pip_refdes/output_files/falcon_mipi_pip.sof
+* agilex_3/refdes-agilex3/axc3000/dsi2_touch_ai_refdes/output_files/axc3000_dsi2_touch.sof
 
 ### Create the QSPI Flash Image
 
