@@ -50,23 +50,23 @@ This sub-system adds the PLL and Reset logic.
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/clock_system.png" width="400" hspace="20"/><br>
 
-Reset Release is a mandatory module in any Agilex-3. It ensures that the FPGA enters User mode after all sectors have been configured. The Reset Controller merges the external active-low input and the Reset Release resets and forwards them to the Reset Extender which has a configurable period for how long the final system reset is asserted for.
+Reset Release is a mandatory module in any Agilex-3. It ensures that the FPGA enters User mode after all sectors have been configured. The Reset Controller merges the external active-low input and the Reset Release resets and forwards them to the Reset Extender which has a configurable period for how long the final system reset is asserted.
 
 ### 2.2  MIPI DSI sub-system
 
-The AXC3000 evaluation kit has a 256Mb hyperRAM device for data storage. It is used to implement the video frame buffer. The video output path starts with the Video Frame Readers which pull the image data from the hyperRAM frame buffer and passes to a Scaler which resizes the image to fill the LCD display, then a Mixer which overlays other items onto the background image. After the Mixer, it goes through a Protocol Converter to prepare the streaming axi4 to be “full” variant due to the DSI2 IP requirement, then gets to the DSI2 module which contains a video timing generator that produces timing for a 1280x800 @60fps video format which goes to the DPHY to be output to the DSI LCD display.
+The AXC3000 evaluation kit has a 256Mb hyperRAM device for data storage. It is used to implement the video frame buffer. The video output path starts with the Video Frame Readers, which pull the image data from the hyperRAM frame buffer and pass it to a Scaler, which resizes the image to fill the LCD display, then a Mixer, which overlays other items onto the background image. After the Mixer, it goes through a Protocol Converter to prepare the streaming axi4 to be “full” variant due to the DSI2 IP requirement, then gets to the DSI2 module, which contains a video timing generator that produces timing for a 1280x800 @60fps video format, which goes to the DPHY to be output to the DSI LCD display.
 
-The NIOS-V CPU is used to initialize most of the forementioned modules. The initialization will be explained in detail, later.
+The NIOS-V CPU is used to initialize most of the aforementioned modules. The initialization will be explained in detail later.
 
 In addition to all of the video elements in this design, the touch screen feature of the LCD panel is being used for user interaction.
 
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/elcamino_dsi2_flow.png" width="800" hspace="20"/><br>
 
-The “evaluation” version of the hyperRAM IP maxes out when using an image format of 640x480, so a format that correspond to half of the horizontal and half of the vertical (640x400) LCD panel resolution was chosen to be in the video frame buffer.
+The “evaluation” version of the hyperRAM IP maxes out when using an image format of 640x480, so a format that corresponds to half of the horizontal and half of the vertical (640x400) LCD panel resolution was chosen to be in the video frame buffer.
 
 ### 2.2.1  Video Frame Reader (VFR)
 
-The Video Frame Reader (VFR) pulls RGB888 video data from the frame buffer. In this design, the frame buffer has been pre-initialized to be black on the left and white on the right. The video data in the hyperRAM fame buffer is accessed via the Synaptic Labs xSPI Multiple Bus Memory Controller (xSPI-MBMC).
+The Video Frame Reader (VFR) pulls RGB888 video data from the frame buffer. In this design, the frame buffer has been pre-initialized to be black on the left and white on the right. The video data in the hyperRAM frame buffer is accessed via the Synaptic Labs xSPI Multiple Bus Memory Controller (xSPI-MBMC).
 
 The NIOS-V initializes it to be aware of the video width, height, number of buffers it can access, inter-line offset, and the start address of the memory-mapped frame buffer.
 
@@ -84,9 +84,9 @@ Input 2 is a custom Verilog module (bl_button_160x100_0) that draws a 160x100 pi
 
 Input 3 is a custom Verilog module (clear_screen_160x100) that draws a 160x100 pixel “CLEAR SCREEN” button, allowing the user to restore the original black/white content of the frame buffer. in3 is always on. Its start coordinates are programmed by the NIOS-V.
 
-Input 4 is a custom Verilog module (elcamino_160x100) that draws a 160x100 pixel “el camino + logo” button, allowing the user to start the AI engine to identify the handwritten object, then the NIOS-V uses that output to print the object's name on the right-hand side of the LCD panel via text_box_0 (in5). 
+Input 4 is a custom Verilog module (elcamino_160x100) that draws a 160x100 pixel “el camino + logo” button, allowing the user to start the AI engine to identify the handwritten object; then the NIOS-V uses that output to print the object's name on the right-hand side of the LCD panel via text_box_0 (in5). 
 
-Input 5 is a VVP Text Box IP block that is created as 32 characters by 4 lines, using Font size 7. It is used to write the identified object's name along with the percent confidence on the right hand of the screen. Its start coordinates and contents are programmed by the NIOS-V.
+Input 5 is a VVP Text Box IP block that is created as 32 characters by 4 lines, using Font size 7. It is used to write the identified object's name along with the percent confidence on the right-hand side of the screen. Its start coordinates and contents are programmed by the NIOS-V.
 
 Input 6 is a VVP Text Box IP block that is created as 32 characters by 1 line, using Font size 7. It is used to label the black screen half at the top of the display region. Its start coordinates and contents are programmed by the NIOS-V.
 
@@ -102,7 +102,7 @@ The NIOS-V initializes it with the frame width and height values.
 
 ### 2.2.5  MIPI DSI-2
 
-The mipi_dsi2 module is configured for 24-bit RGB data, with 1280 pixels per line, and CRC/ECC insertion. It has a video timing engine which is manually configured as seen in the **figure below, to generate 1280x800 @60fps.**
+The mipi_dsi2 module is configured for 24-bit RGB data, with 1280 pixels per line, and CRC/ECC insertion. It has a video timing engine that is manually configured, as seen in the **figure below, to generate 1280x800 @60fps.**
 
 The mipi_dsi2 does not get any further initialization by the NIOS-V.
 
@@ -111,7 +111,7 @@ The mipi_dsi2 does not get any further initialization by the NIOS-V.
 Other calculations are done as follows:
 
         60fps = 16.667 ms/frame
-        Allowing 928 lines/frame for a 800-line image
+        Allowing 928 lines/frame for an 800-line image
         Clock freq = MIPI_data_rate/(PPI_width/2) = 1000x106/(16/2)=125MHz
         HTOTAL=(clock_freq*PIP)/(frame_rate_hz*VTOTAL) = (125x106*1)/(60*928) = 2245
         HB_END = HTOTAL – HACTIVE = 2245 – 1280 = 965
@@ -136,15 +136,15 @@ These peripherals are:
 
 onchip_memory : This is 96KB onchip SRAM, made up of M20K memory blocks, to hold NIOS-V execution code.,
 
-jtag_master : This module allows the user to access peripherals on the NIOS-V bus via the System Console tool which uses TCL commands to perform debugging.
+jtag_master : This module allows the user to access peripherals on the NIOS-V bus via the System Console tool, which uses TCL commands to perform debugging.
 
-sysid : This is a 32-bit user-programmable register. The NIOS-V code parses it and displays it content on a terminal (via the lw_uart). It is programmed with 0xAC302610. The “AC3” is for Agilex-3 AXC3000, “02610” is for Quartus version 26.1.0.
+sysid : This is a 32-bit user-programmable register. The NIOS-V code parses it and displays its content on a terminal (via the lw_uart). It is programmed with 0xAC302610. The “AC3” is for Agilex-3 AXC3000, “02610” is for Quartus version 26.1.0.
 
 camera_i2c : This module drives the I2C connected to the CRUVI-HS via the TEC0278-01 MIPI adapter. It is used to initialize the DSI LCD panel.
 
 lw_uart : This module is used for the stdin and stdout of the C-code running on the NIOS-V processor.
 
-rti_100ms : This interval timer is used to generate periodic interrupts for the processor to to query the status of the touch screen controller. It is initialized by default to 100ms but the processor code speeds it up to provide more finger touch points as the user draws on the screen.
+rti_100ms : This interval timer is used to generate periodic interrupts for the processor to query the status of the touch screen controller. It is initialized by default to 100ms but the processor code speeds it up to provide more finger touch points as the user draws on the screen.
 
 pio_led : This 3-bit output I/O drives the RGB LED to indicate the status.
 
@@ -223,7 +223,7 @@ This will take a few seconds to complete.
 ### Prerequisites
 
 * Host machine running Windows or Linux.
-* Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
+* Internet connection to download the tools and clone the repositories from github. If you are behind a firewall, you will need your system administrator to enable you to get to the git trees.
 * Quartus Prime Pro version 26.1
 * Licenses : 
    * NIOS-V free license
