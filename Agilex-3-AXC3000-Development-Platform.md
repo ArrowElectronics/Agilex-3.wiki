@@ -65,6 +65,7 @@ The following platforms are ready to be used in their existing state and do not 
 * [MIPI CSI/2 to DSI/2 Reference Design](https://github.com/ArrowElectronics/Agilex-3/wiki/MIPI-CSI2-to-DSI2)
 * [MIPI DSI Touch with AI](https://github.com/ArrowElectronics/Agilex-3/wiki/MIPI-DSI-Touch-with-AI)
 * [Image Recognition with AI](https://github.com/ArrowElectronics/Agilex-3/wiki/Image-Recognition-with-AI)
+* [Image Recognition with AI](https://github.com/ArrowElectronics/Agilex-3/wiki/Image-Recognition-with-AI-800-by-400)
 
 
 ## Developer Documentation
