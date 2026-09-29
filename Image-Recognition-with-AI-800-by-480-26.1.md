@@ -100,7 +100,7 @@ The mipi_dsi2 module is configured for 24-bit RGB data, with 800 pixels per line
 
 The mipi_dsi2 does not get any further initialization by the NIOS-V.
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/ec_800x480_dsi2_timing.png" width="800" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/ec_800x480_dsi2_timing.png" width="700" hspace="20"/><br>
 
 Other calculations are done as follows:
 
@@ -166,14 +166,13 @@ There are a few hardware items required to use this reference design successfull
 
 ### Assemble the Hardware
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/DSI_TOUCH.png" width="800" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/ec_800x480_assembly.png" width="700" hspace="20"/><br>
 <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/tec0278.png" width="400" hspace="20"/><br>
 
-* Plug one end of the USB-C cable in the DSI LCD panel receptacle
+* Plug one end of the USB-C cable in the AXC3000
 * Insert the TEC0278-01 CRUVI adapter into the AXC3000 receptacle and tighten the provided screw.
-* connect the 15-pin FFC cable (pins facing away from PCB) into the DSI LCD panel connector and tighten the black tab
-* connect the other end of the 15-pin FFC cable into the TEC0278-01 connector labeled ***DISPLAY*** (pins facing the CAMERA connector) and tighten the black tab
-* Connect the jumper wires between the DSI LCD 5V/GND pins and the 5V/GND MKR pins on the AXC3000
+* connect the 15-pin FFC cable (pins facing away from PCB) into the DSI LCD panel connector (pins facing away from panel) and tighten the black tab
+* connect the other end of the 15-pin FFC cable into the TEC0278-01 connector labeled ***DISPLAY*** (pins facing the adjacent CAMERA connector) and tighten the black tab
 
 ## Flash the FPGA Configuration File
 * Download the FPGA jic image [axc3000_dsi_touch.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX3_REFDES/axc3000_dsi2_touch.jic)
@@ -189,7 +188,7 @@ Add JTAG Hardware. If the Hardware Setup has 'No hardware'
         $ Press the Hardware Setup button
         $   Double click USB Blaster III, then Press Close
         $ Select the FPGA icon and click on the **Change File...** button, 
-        $   Navigate to the **output_files/axc3000_dsi_touch.jic** file and select it
+        $   Navigate to the **output_files/axc3000_dsi2_touch.jic** file and select it
         $ Check the **Program/Configure** box on the .jic row
         $ Click the Start Button
 
@@ -302,7 +301,7 @@ The following file is created:
  
 
 The following file is created:
-* agilex_3/refdes-agilex3/axc3000/dsi2_touch_ai_refdes/output_files/axc3000_dsi_touch.jic
+* agilex_3/refdes-agilex3/axc3000/dsi2_touch_ai_refdes/output_files/axc3000_dsi2_touch.jic
 
 <br>  
 
@@ -316,7 +315,7 @@ The USB-C port on the AXC3000 is only used for configuring the FPGA and a user i
 
 ***
 
-**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-3/wiki/MIPI-DSI-TOUCH-with-AI-26.1#table-of-contents)**  
+**[Return - Table of Contents](#table-of-contents)**  
 
 [Waveshare]: <https://www.amazon.com/dp/B0C65YZYCG?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1>
 [TEC0278-01]: <https://www.arrow.com/en/products/tec0278-01/trenz-electronic-gmbh.html>
