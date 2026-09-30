@@ -241,7 +241,7 @@ For Linux: Open a shell and then enter niosv-shell at the prompt.
 
         $ cd $TOP_FOLDER
         $ git clone -b QPDS26.1_REV2_REL_AGILEX3_REFDES https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
-        $ cd refdes-agilex3/axc3000/dsi2_touch_ai_refdes_800x480
+        $ cd refdes-agilex3/axc3000/dsi2_touch_elcamino_ai_refdes_800x480
 
 ### Build the Software
 
