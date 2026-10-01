@@ -175,7 +175,7 @@ There are a few hardware items required to use this reference design successfull
 * connect the other end of the 15-pin FFC cable into the TEC0278-01 connector labeled ***DISPLAY*** (pins facing the adjacent CAMERA connector) and tighten the black tab
 
 ## Flash the FPGA Configuration File
-* Download the FPGA jic image [axc3000_dsi_touch.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX3_REFDES/axc3000_dsi2_touch.jic)
+* Download the FPGA jic image [axc3000_dsi2_touch.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REV3_REL_AGILEX3_REFDES/axc3000_dsi2_touch.jic)
 
 * A USB-C cable is required to be plugged into the AXC3000 for JTAG configuration.
 
