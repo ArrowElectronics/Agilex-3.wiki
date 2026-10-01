@@ -205,6 +205,21 @@ Add JTAG Hardware. If the Hardware Setup has 'No hardware'
 
 This will take a few seconds to complete.
 
+## Run the Demo
+
+The demo runs without using a terminal for user interaction.
+
+With a pre-programmed FPGA and the hardware assembled as described earlier, 
+
+   - Connect a USB-C cable from a 5VDC source to the DSI LCD panel. The demo runs by applying power.
+   - Using your finger, draw on the black portion of the LCD panel, one of the 10 previously listed objects
+   - Touch the "el camino" icon/button to run the AI object recognition. 
+        - The result, with a percent confidence, is displayed in the white half of the LCD panel.
+   - The "CLEAR SCREEN" touch icon/button is used to clear the screen 
+   - Optionally, the Backlight icon/button can be used to adjust screen brightness.
+
+<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/DSI2_AI/run_demo.png" width="500" hspace="20"/><br>
+
 ## Build Instructions
 
 [Release Contents](#release-contents)\
