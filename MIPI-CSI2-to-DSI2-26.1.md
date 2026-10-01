@@ -96,7 +96,7 @@ The following components are required for the demo:
 
 ## Flash the FPGA Configuration File
 
-Download the FPGA jic image [axc3000_mipi_top.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/axc3000_mipi_top.jic)
+Download the FPGA jic image [axc3000_mipi_top.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX3_REFDES/axc3000_mipi_top.jic)
 
 ### Program the JIC image in the QSPI Flash
 
