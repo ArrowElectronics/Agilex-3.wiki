@@ -223,7 +223,7 @@ With a pre-programmed FPGA,
 
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
-| GHRD | [https://github.com/ArrowElectronics/refdes-agilex3](https://github.com/ArrowElectronics/refdes-agilex3) | master | [QPDS26.1_REV3_REL_AGILEX3_REFDES](https://github.com/ArrowElectronics/refdes-agilex3/releases/tag/QPDS26.1_REV3_REL_AGILEX3_REFDES)/71879c887b50a4f636405b9adff06fbc4b612c1a |
+| GHRD | [https://github.com/ArrowElectronics/refdes-agilex3](https://github.com/ArrowElectronics/refdes-agilex3) | master | [QPDS26.1_REV3_REL_AGILEX3_REFDES](https://github.com/ArrowElectronics/refdes-agilex3/releases/tag/QPDS26.1_REV3_REL_AGILEX3_REFDES)/71699417fbb4d618073594e00378ab453c2df50d |
 
 
 ### Prerequisites
@@ -255,7 +255,7 @@ For Linux: Open a shell and then enter niosv-shell at the prompt.
 ### Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone -b QPDS26.1_REV2_REL_AGILEX3_REFDES https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
+        $ git clone -b QPDS26.1_REV3_REL_AGILEX3_REFDES https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
         $ cd refdes-agilex3/axc3000/dsi_touch_elcamino_ai_refdes_800x480
 
 ### Build the Software
