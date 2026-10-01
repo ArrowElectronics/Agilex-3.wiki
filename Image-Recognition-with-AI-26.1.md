@@ -184,7 +184,7 @@ There are a few hardware items required to use this reference design successfull
 * Connect the jumper wires between the DSI LCD 5V/GND pins and the 5V/GND MKR pins on the AXC3000
 
 ## Flash the FPGA Configuration File
-* Download the FPGA jic image [axc3000_dsi_touch.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REV2_REL_AGILEX3_REFDES/axc3000_dsi2_touch.jic)
+* Download the FPGA jic image [axc3000_dsi2_touch.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REV2_REL_AGILEX3_REFDES/axc3000_dsi2_touch.jic)
 
 * A USB-C cable is required to be plugged into the AXC3000 for JTAG configuration.
 
@@ -197,7 +197,7 @@ Add JTAG Hardware. If the Hardware Setup has 'No hardware'
         $ Press the Hardware Setup button
         $   Double click USB Blaster III, then Press Close
         $ Select the FPGA icon and click on the **Change File...** button, 
-        $   Navigate to the **output_files/axc3000_dsi_touch.jic** file and select it
+        $   Navigate to the **output_files/axc3000_dsi2_touch.jic** file and select it
         $ Check the **Program/Configure** box on the .jic row
         $ Click the Start Button
 
