@@ -310,7 +310,7 @@ The following file is created:
  
 
 The following file is created:
-* agilex_3/refdes-agilex3/axc3000/dsi2_touch_ai_refdes/output_files/axc3000_dsi_touch.jic
+* agilex_3/refdes-agilex3/axc3000/dsi2_touch_ai_refdes/output_files/axc3000_dsi2_touch.jic
 
 <br>  
 
