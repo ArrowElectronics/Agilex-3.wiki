@@ -182,6 +182,10 @@ There are a few hardware items required to use this reference design successfull
 * connect the 15-pin FFC cable (pins facing away from PCB) into the DSI LCD panel connector and tighten the black tab
 * connect the other end of the 15-pin FFC cable into the TEC0278-01 connector labeled ***DISPLAY*** (pins facing the CAMERA connector) and tighten the black tab
 * Connect the jumper wires between the DSI LCD 5V/GND pins and the 5V/GND MKR pins on the AXC3000
+* Plug the other end of the USB-C cable in a 5VDC source   
+**IMPORTANT: **
+**   - LCD USB-C must be powered before applying power to the AXC3000 via is programming cable**
+**   - ONLY LCD Panel power is needed. AXC3000 gets its power via the jumper cables**
 
 ## Flash the FPGA Configuration File
 * Download the FPGA jic image [axc3000_dsi2_touch.jic](https://axe3000.s3.us-east-1.amazonaws.com/QPDS26.1_REV2_REL_AGILEX3_REFDES/axc3000_dsi2_touch.jic)
